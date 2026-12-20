@@ -16,4 +16,5 @@ A menu-driven calculator developed in C++.
 - C++ functions
 - Conditional statements
 - Loops
-- Basic data structures
+- File Handling (fstream)
+- Arrays
